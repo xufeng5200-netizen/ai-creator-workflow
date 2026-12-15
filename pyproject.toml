@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-creator-workflow"
+version = "0.1.0"
+description = "Local-first workflow manager for AI content creators (no paid APIs, JSON storage)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "xufeng" }]
+keywords = ["workflow", "content-creator", "cli", "local-first"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+ai-creator-workflow = "ai_creator_workflow.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ai_creator_workflow*"]
